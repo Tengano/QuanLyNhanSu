@@ -1,0 +1,44 @@
+5
+VanPhong
+Nguyen Van An
+NV001
+15/03/2000
+Nam
+Ha Noi
+01/01/2025
+1.5e+07
+Phong Hanh Chinh
+CongNhan
+Tran Thi Binh
+NV002
+20/05/2002
+Nu
+Hai Phong
+15/02/2025
+1.2e+07
+VanPhong
+Le Van Cuong
+NV003
+10/07/2000
+Nam
+Da Nang
+10/03/2025
+1.8e+07
+Phong Ke Toan
+CongNhan
+Pham Thi Dung
+NV004
+25/11/2001
+Nu
+Hue
+20/04/2025
+1.1e+07
+VanPhong
+Hoang Van Dong
+NV005
+05/09/2003
+Nam
+TP Ho Chi Minh
+01/06/2025
+2e+07
+Phong Nhan Su
